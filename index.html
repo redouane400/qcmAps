@@ -3,30 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
     <title>QCM APS Premium Quiz</title>
+    <script src="script.js"></script>
 </head>
 <body>
-    <h1>Welcome to the QCM APS Premium Quiz</h1>
-    <p>Prepare yourself with a variety of questions to test your knowledge.</p>
-    <h2>Quiz Content</h2>
-    <form>
-        <label for="question1">1. What is the capital of France?</label><br>
-        <input type="radio" id="paris" name="question1" value="Paris">
-        <label for="paris">Paris</label><br>
-        <input type="radio" id="london" name="question1" value="London">
-        <label for="london">London</label><br>
-        <input type="radio" id="berlin" name="question1" value="Berlin">
-        <label for="berlin">Berlin</label><br>
-
-        <label for="question2">2. Who wrote 'Hamlet'?</label><br>
-        <input type="radio" id="shakespeare" name="question2" value="Shakespeare">
-        <label for="shakespeare">Shakespeare</label><br>
-        <input type="radio" id="dickens" name="question2" value="Dickens">
-        <label for="dickens">Dickens</label><br>
-        <input type="radio" id="twain" name="question2" value="Twain">
-        <label for="twain">Twain</label><br>
-
-        <input type="submit" value="Submit">
-    </form>
+    <div class="container">
+        <h1>QCM APS Premium Quiz: Security and Prevention Agents</h1>
+        <form id="quizForm">
+            <div class="question" id="question1">
+                <p>1. What is the primary role of security agents?</p>
+                <label><input type="radio" name="q1" value="a"> A) To prevent crime</label><br>
+                <label><input type="radio" name="q1" value="b"> B) To investigate crimes</label><br>
+                <label><input type="radio" name="q1" value="c"> C) To provide legal advice</label><br>
+                <label><input type="radio" name="q1" value="d"> D) To testify in court</label>
+            </div>
+            <div class="question" id="question2">
+                <p>2. Which of the following is a common duty of prevention agents?</p>
+                <label><input type="radio" name="q2" value="a"> A) Monitoring security systems</label><br>
+                <label><input type="radio" name="q2" value="b"> B) Writing legal documents</label><br>
+                <label><input type="radio" name="q2" value="c"> C) Conducting background checks</label><br>
+                <label><input type="radio" name="q2" value="d"> D) Administering first aid</label>
+            </div>
+            <!-- Additional questions (3 to 40) would be added here in similar format -->
+            <button type="submit">Submit Quiz</button>
+        </form>
+    </div>
 </body>
 </html>
